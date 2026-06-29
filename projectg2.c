@@ -5,7 +5,7 @@ void boolList();
 struct book {
 	int book_id,book_qty;
 	char book_name[40],p_date[15];
-	float book_price;
+	float book_price,test;
 };
 void main()
 {
